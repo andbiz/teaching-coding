@@ -33,7 +33,7 @@ let randomBetweenMinAndMax = Math.floor(Math.random() * (max - min)) + min
 
 // 8
 // random d6 roll
-// compute hasWon variable which is true when the roll is 6, false otherwise
+// create a hasWon variable which is true when the roll is 6, false otherwise
 // print hasWon
 
 // 9
@@ -49,4 +49,5 @@ let area = radius**2 * Math.PI;
 // similar to .length with strings
 
 // 9
-// Generate random user age and decide if the user can drive
+// Generate random user age and compute a canDrive variable:
+// true if the user can drive, false otherwise, to check if the user can drive
