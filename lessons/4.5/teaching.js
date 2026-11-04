@@ -1,7 +1,8 @@
 // 1
+// run multiple times the following lines.
+// what do you observe?
 let r = Math.random();
 console.log(r);
-// run multiple times
 
 // 2
 // what is the range of values returned by Math.random()?
