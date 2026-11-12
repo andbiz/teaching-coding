@@ -22,7 +22,7 @@ let homeworkGrade = 27
 // create a boolean variable instead: deservesLaudem which is true if the student deserves a laudem
 
 // 6
-// see the examples so far: in which cases the origin of a value use a literal, or a variable, or an expression
+// see the examples so far: in which cases the origin of the boolean value was use a literal, a variable, or an expression?
 
 // 7
 // of course the Body can contain something else than simple console.log instructions!
