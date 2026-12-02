@@ -5,7 +5,7 @@ function generateRandomNumber() {
 
 console.log(generateRandomNumber());
 
-// SyntaxError?
+// We defined a function without parameters. Is this a SyntaxError?
 
 // 2
 function printDate() {
