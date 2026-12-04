@@ -31,12 +31,12 @@ console.log(rollDice(20));
 function createUser(name, authorized=false) {
     console.log('User ' + name)
     if (authorized) {
-        console.log('User ' + name + ' is authorized: ' + authorized);
+        console.log('User ' + name + ' is authorized');
     }
 }
 
 // discuss the following cases:
-console.log(createUser('Andrea'));
-console.log(createUser('Bob', true));
-console.log(createUser());
-console.log(createUser(false));
+createUser('Andrea'); 
+createUser('Bob', true);
+createUser();
+createUser(false);
