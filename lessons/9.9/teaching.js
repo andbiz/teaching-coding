@@ -6,8 +6,9 @@ let student = {
     'grade': 'A'
 };
 
-// add the detail 'hobby' to the student object
+// modify the grade of the student to 'A+'
 
 // 2
-// modify the grade of the student to 'A+'
+// add the detail 'hobby' to the student object
+
 
